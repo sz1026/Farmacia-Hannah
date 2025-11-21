@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FarmaciaHannah.core/FarmaciaHannah.core.csproj" />
+  <Project Path="FarmaciaHannah.forms/FarmaciaHannah.forms.csproj" />
+</Solution>
